@@ -1,0 +1,5 @@
+# Netlify redirects para SPA
+/*    /index.html   200
+
+# Netlify Forms
+/api/contact    /index.html   200
